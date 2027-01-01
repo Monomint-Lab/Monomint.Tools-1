@@ -1,4 +1,4 @@
-# CLAUDE.md — MonoMint 팀 규칙서 (ClauseGuard · ReviewReply)
+# CLAUDE.md — MonoMint 팀 규칙서 (ClauseGuard · Tools-1)
 
 이 파일은 맥미니 **Claude Code(🐹 햄찌)**가 이 저장소를 열자마자 읽는 팀 규칙서입니다.
 모르는 것이 있으면 **이 파일 → `README.md` → `tools/qa.py`** 순서로 확인하세요.
@@ -90,11 +90,11 @@ git status                         # 남의 변경이 없는지 확인
 - **같은 실패 2회면 멈춤**: 세 번째는 같은 방법을 쓰지 않습니다. 방법을 바꾸거나 막힌 이유 1줄을 남기고 넘깁니다.
 - **비밀·개인정보**: API 키는 `~/.config/monomint/.env`에만 둡니다. 커밋·PR·노션에 키, 실명, 전화번호를 적지 않습니다. 차단 검사를 `--no-verify`로 건너뛰지 않습니다.
 
-## 6. 이 저장소 — `Monomint-Lab/Monomint.ReviewReply`
+## 6. 이 저장소 — `Monomint-Lab/Monomint.Tools-1`
 
-**무엇:** **ClauseGuard v2.1** — 계약서 안전 검토(독소조항 체크 + 사진 OCR). 한 장짜리 정적 페이지. 서버·로그인·외부 전송 없음, 붙여넣은 문구는 브라우저 안의 규칙 엔진에서만 검사하고 사진도 `FileReader`/Tesseract로 기기에서만 읽습니다. GitHub Pages `main` 루트 배포, `https://monomint-lab.github.io/Monomint.ReviewReply/`.
+**무엇:** **ClauseGuard v2.1** — 계약서 안전 검토(독소조항 체크 + 사진 OCR). 한 장짜리 정적 페이지. 서버·로그인·외부 전송 없음, 붙여넣은 문구는 브라우저 안의 규칙 엔진에서만 검사하고 사진도 `FileReader`/Tesseract로 기기에서만 읽습니다. GitHub Pages `main` 루트 배포, `https://monomint-lab.github.io/Monomint.Tools-1/`.
 
-⚠ 저장소 이름(`ReviewReply`)과 제품 이름(`ClauseGuard`)이 다릅니다. **저장소·URL은 그대로 두고**, 화면·README에는 ClauseGuard를 씁니다. 옛 리뷰 답글 생성기(v1.2)는 2026-12-11에 대체·삭제되었으니 되살리지 않습니다.
+⚠ 2026-12-26 저장소 이름을 `Monomint.ReviewReply` → `Monomint.Tools-1`로 바꿨습니다. 옛 주소 `https://monomint-lab.github.io/Monomint.ReviewReply/`는 404이므로 쓰지 않고, 주소는 `https://monomint-lab.github.io/Monomint.Tools-1/`입니다(canonical·sitemap·robots 모두 Tools-1). 제품 이름은 화면·README처럼 ClauseGuard를 씁니다. 옛 리뷰 답글 생성기(v1.2)는 2026-12-11에 대체·삭제되었으니 되살리지 않습니다.
 
 **파일 지도**
 ```
