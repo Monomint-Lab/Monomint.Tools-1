@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""ClauseGuard (Monomint.ReviewReply) — one reusable verification run.
+"""ClauseGuard (Monomint.Tools-1) — one reusable verification run.
 
     python3 tools/qa.py            # serve this folder locally and test
     python3 tools/qa.py --live     # test https://monomint-lab.github.io/Monomint.Tools-1/

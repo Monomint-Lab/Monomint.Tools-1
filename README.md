@@ -1,9 +1,9 @@
 # ClauseGuard v2.1 — 계약서 안전 검토 (독소조항 체크 · 사진 OCR)
 
-`Monomint-Lab/Monomint.ReviewReply` 저장소의 페이지. 2026-12-11에 기존 리뷰 답글 생성기(v1.2)를 대체했고,
+`Monomint-Lab/Monomint.Tools-1` 저장소의 페이지(2026-12-26 옛 `Monomint.ReviewReply`에서 이름을 바꿨습니다). 2026-12-11에 기존 리뷰 답글 생성기(v1.2)를 대체했고,
 같은 날 v1.0 체크기를 상용 서비스 수준(v2.0)으로 확장했다.
 
-- 라이브: https://monomint-lab.github.io/Monomint.ReviewReply/
+- 라이브: https://monomint-lab.github.io/Monomint.Tools-1/
 - 서버·로그인·외부 전송 없음. 붙여넣은 문구는 브라우저 안의 규칙 엔진에서만 검사하고, 파일도 `FileReader`로 기기에서만 읽는다.
 - 카테고리 3종: 전·월세 특약 / 프리랜서·외주 용역 / 근로·알바. 규칙 35개 + 카테고리별 필수 보호 조항 6개.
 
